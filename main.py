@@ -8,4 +8,5 @@ class Producto:
         descuento = self.precio*(porcentaje/100)
         self.precio = descuento
 
-    
+    def comprobar_stock(self,cantidad):
+        return self.stock>=cantidad
